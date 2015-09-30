@@ -60,6 +60,58 @@ LPC1114で8×8ドットのマトリクスLEDを制御し、流れる文字やア
 ###シリアル通信(uart)
 アニメーションアプリが表示されている時に、uartからIchigoDotSが文字を受け取ると、外部制御モード(MATLED互換)に入ります。  
 
+####uartコマンド一覧
+##### パターンの表示
+MATLED SHOW [Pattern]  
+Pattern : マトリクスを左から右へ、列ごとに16進数で表した文字列
+
+マトリクスに指定したパターンを表示します。  
+例) 全LED点灯  
+MATLED SHOW FFFFFFFFFFFFFFFF  
+例) BitMan  
+MATLED SHOW 0098E41F1FE49800  
+
++|00|98|E4|1F|1F|E4|98|00
+----|----|----|----|----|----|----|----|----
+1||||◯|◯|||  
+2||||◯|◯|||
+4|||◯|◯|◯|◯||
+8||◯||◯|◯||◯|
+1||◯||◯|◯||◯|
+2|||◯||◯|||
+4|||◯||◯|||
+8||◯|◯||◯|◯||
+
+Patternが短い場合、指定された列数分、表示されているパターンを左にずらし、指定されたパターンを一番右の列に追加します。  
+例) 現在の表示を1列左にずらし、一番右の列は中央2行を点灯する  
+MATLED SHOW 18
+
+実行後の出力  
+MATLED SHOW [表示されていたPattern]
+
+##### 1列をスクロールで表示
+MATLED PUSH [Column Pattern]  
+例) MATLED SHOW 255
+
+##### アニメーションのセット
+MATLED SET [n(0-99)] [pattern] [wait(def:100)]  
+例) MATLED SET 0 FFFFFFFFFFFFFFFF 100
+
+##### パターンアニメーション開始
+MATLED RUN
+
+##### パターンアニメーション停止
+MATLED STOP
+
+##### パターン保存
+MATLED SAVE
+
+##### パターン読み込み
+MATLED LOAD
+
+##### パターン消去
+MATLED CLEAR
+
 ### ビルド環境
 
 ビルドにはGCC ARM Embedded (gcc-arm-none-eabi)を使用しています。
