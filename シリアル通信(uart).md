@@ -25,7 +25,7 @@ Pancakeを意識しているのですが、未テストです。バイナリモ�
 ## MATLED SHOW [Pattern] - パターンの表示
 #### 引数
 Pattern : マトリクスを左から右へ、列ごとに16進数で表した文字列
-#### 実行後の出力  
+#### 出力  
 > MATLED SHOW [表示されていたPattern]
 
 マトリクスに指定したパターンを表示します。  
@@ -53,7 +53,7 @@ Patternが短い場合、指定された列数分、表示されているパタ�
 ## MATLED PUSH [Column Pattern] - 1列をスクロールで表示
 #### 引数
 Column Pattern : 一列分の表示データを10進数で記述する
-#### 実行後の出力  
+#### 出力  
 > MATLED PUSH [一番左に表示されていた列の表示データを10進数で表現した値]
 
 ## MATLED SET [n(0-99)] [pattern] [wait] - アニメーションのセット
@@ -61,7 +61,7 @@ Column Pattern : 一列分の表示データを10進数で記述する
 n : 表示順序。1から順番に  
 pattern : 1画面分の表示データ  
 wait : 表示する時間をミリ秒で表現。デフォルト100  
-#### 実行後の出力  
+#### 出力  
 なし
 #### 例) MATLED SET 0 FFFFFFFFFFFFFFFF 100
 
@@ -70,17 +70,17 @@ wait : 表示する時間をミリ秒で表現。デフォルト100
 > MATLED SHOW [表示されていたPattern]
 
 ## MATLED STOP - パターンアニメーション停止
-#### 実行後の出力  
+#### 出力  
 > STOP
 
 ## MATLED SAVE - パターン保存
-#### 実行後の出力  
+#### 出力  
 > SAVE
 
 ## MATLED LOAD - パターン読み込み
-#### 実行後の出力  
+#### 出力  
 > LOAD
 
 ## MATLED CLEAR - パターン消去
-#### 実行後の出力  
+#### 出力  
 > CLEAR
