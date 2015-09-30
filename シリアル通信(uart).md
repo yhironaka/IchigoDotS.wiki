@@ -1,4 +1,8 @@
-#uartコマンド一覧
+# 概要
+アニメーションアプリが表示されている時に、uartからIchigoDotSが文字を受け取ると、外部制御モード(MATLED互換)に入ります。
+uartを利用するとIchigoJamやパソコン、その他、外部からIchigoDotSを制御できます。
+
+# uartコマンド一覧
 ## MATLED SHOW [Pattern] - パターンの表示
 #### 引数
 Pattern : マトリクスを左から右へ、列ごとに16進数で表した文字列
