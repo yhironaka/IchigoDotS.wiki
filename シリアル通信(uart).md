@@ -1,4 +1,4 @@
-# 概要
+# シリアル通信(uart) - 概要
 アニメーションアプリが表示されている時に、uartからIchigoDotSが文字を受け取ると、外部制御モード(MATLED互換)に入ります。
 uartを利用するとIchigoJamやパソコン、その他、外部からIchigoDotSを制御できます。
 
