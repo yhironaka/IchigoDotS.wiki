@@ -1,7 +1,7 @@
 ## 概要
 <img src="https://raw.githubusercontent.com/yhironaka/yhironaka.github.io/master/images/IchigoDotS/IMG_4543.jpg" width="320px">  
 LPC1114で8×8ドットのマトリクスLEDを制御し、流れる文字やアニメーション、簡単なゲームができるおもちゃのファームウェアです。  
-オリジナルは、福野泰介さんが開発しました。これを私、廣中靖久がforkして機能の拡充を行い、公開しています。
+オリジナルは、福野泰介さんが開発しました。これを、廣中靖久がforkして機能の拡充を行い、公開しています。
 
 ## 主な仕様
 
