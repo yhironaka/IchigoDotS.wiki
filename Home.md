@@ -47,7 +47,7 @@ IchigoDotの情報が集まっている場所
 > IchigoDot情報集積所
 > http://ichigodot.cocolog-nifty.com/
 
-IchigoDotのオリジナル公開場所
+IchigoDotについてディスカッションできる場所
 > IchigoJam-FAN Facebookグループ
 > https://www.facebook.com/groups/ichigojam/
 
