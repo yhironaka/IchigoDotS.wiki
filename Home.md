@@ -35,11 +35,29 @@ uartを利用するとIchigoJamやパソコン、その他、外部からIchigoD
 
 ### ビルド環境
 
+#### コンパイラ
+
 ビルドにはGCC ARM Embedded (gcc-arm-none-eabi)を使用しています。
 よく検索で見つかるlpcxpressoでは有りません。  
 福野さんのオリジナルのMakefileを見たら、CCにこれを使用していましたので。
 > GCC ARM Embedded
 > https://launchpad.net/gcc-arm-embedded/+download
+
+#### Makefile・hexファイル
+
+画面の初期表示の角度に応じて、4種類のhexファイルを用意しています。   
+これは、マトリクスLEDのどの辺を上にして使いたいか、に応じて選んで頂けます。
+
+マトリクスLEDの出っ張りを上・左になるようにして上から見た場合
+<img src="https://github.com/yhironaka/yhironaka.github.io/blob/master/images/IchigoDotS/IchigoDot-Rotate.jpg?raw=true">  
+
+hexファイル名|ROTATE|make方法|コメント
+----|----|----|----
+IchigoDotS_R0.hex|ROTATE=0|make -f MakefileR0|斎藤 史郎様のIchigo64の現在の対応角度
+IchigoDotS_R1.hex|ROTATE=1|make -f MakefileR1|ショップ　スプラウト様のIchigoDotキットの推奨値
+IchigoDotS_R2.hex|ROTATE=2|make|従来のIchigoDotSデフォルト
+IchigoDotS_R3.hex|ROTATE=3|make -f MakefileR3|Ichigo64の今後はこれが良さそう
+
 
 # その他関連リンク
 
@@ -54,4 +72,3 @@ IchigoDotについてディスカッションできる場所
 IchigoDotのオリジナル作者、福野泰介のBlog
 > 福野泰介の一日一創
 > http://fukuno.jig.jp/
-
