@@ -84,3 +84,19 @@ wait : 表示する時間をミリ秒で表現。デフォルト100
 ## MATLED CLEAR - パターン消去
 #### 出力  
 > CLEAR
+
+## MATLED ROTATE n - 表示の向きを指定
+#### 引数
+n = 0〜3   
+マトリクスLEDの出っ張りを上・左になるようにして上から見た場合
+<img src="https://github.com/yhironaka/yhironaka.github.io/blob/master/images/IchigoDotS/IchigoDot-Rotate.jpg?raw=true">  
+
+ROTATE|コマンド
+----|----
+ROTATE=0|MATLED ROTATE 0
+ROTATE=1|MATLED ROTATE 1
+ROTATE=2|MATLED ROTATE 2
+ROTATE=3|MATLED ROTATE 3
+
+#### 出力  
+ROTATE n
