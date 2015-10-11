@@ -69,6 +69,6 @@ IchigoDotについてディスカッションできる場所
 > IchigoJam-FAN Facebookグループ
 > https://www.facebook.com/groups/ichigojam/
 
-IchigoDotのオリジナル作者、福野泰介のBlog
+IchigoDotのオリジナル作者、福野泰介さんのBlog
 > 福野泰介の一日一創
 > http://fukuno.jig.jp/
