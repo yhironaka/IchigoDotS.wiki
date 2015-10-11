@@ -53,8 +53,8 @@ uartを利用するとIchigoJamやパソコン、その他、外部からIchigoD
 
 hexファイル名|ROTATE|make方法|コメント
 ----|----|----|----
-IchigoDotS_R0.hex|ROTATE=0|make -f MakefileR0|斎藤 史郎様のIchigo64の現在の対応角度
-IchigoDotS_R1.hex|ROTATE=1|make -f MakefileR1|ショップ　スプラウト様のIchigoDotキットの推奨値
+IchigoDotS_R0.hex|ROTATE=0|make -f MakefileR0|斎藤史郎様のIchigo64 現在の対応角度
+IchigoDotS_R1.hex|ROTATE=1|make -f MakefileR1|ショップスプラウト様の IchigoDotキットの推奨値
 IchigoDotS_R2.hex|ROTATE=2|make|従来のIchigoDotSデフォルト
 IchigoDotS_R3.hex|ROTATE=3|make -f MakefileR3|Ichigo64の今後はこれが良さそう
 
